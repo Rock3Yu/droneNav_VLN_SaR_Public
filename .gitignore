@@ -1,0 +1,78 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# ML: checkpoints & weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.pkl
+checkpoints/
+weights/
+adapter_model/
+
+# ML: training logs & outputs
+wandb/
+runs/
+outputs/
+logs/
+*.log
+train/eval_out/
+train/eval_sar_out/
+
+# TFDS / RLDS data
+*.tfrecord
+*.tfrecord-*
+dataset_info.json
+features.json
+
+# Point cloud & large scene files
+*.pcd
+scene_data/pcd_map/
+
+# ROS2 build artifacts 
+tool_ws/build/
+tool_ws/install/
+tool_ws/log/
+tool_ws/src/pcd_gen/tmp_pcd_map/*.pcd
+
+# IDE 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+*.env
+tool_ws/src/ins_gen/gpt_api_config.json
